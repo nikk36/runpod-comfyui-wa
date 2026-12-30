@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+__pycache__/
+.venv/
+outputs/
+request.json

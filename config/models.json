@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "volume_model_root": "models",
+  "profiles": {
+    "wan22-t2v": {
+      "description": "WAN 2.2 14B text-to-video, FP8 scaled high/low experts with shared text encoder and VAE.",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "repo_id": "Comfy-Org/Wan-2.2",
+          "filename": "split_files/diffusion_models/wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
+          "target": "diffusion_models"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan-2.2",
+          "filename": "split_files/diffusion_models/wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
+          "target": "diffusion_models"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+          "filename": "split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "target": "text_encoders"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+          "filename": "split_files/vae/wan_2.1_vae.safetensors",
+          "target": "vae"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan-2.2",
+          "filename": "split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan-2.2",
+          "filename": "split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors",
+          "target": "loras"
+        }
+      ]
+    },
+    "wan22-i2v": {
+      "description": "WAN 2.2 14B image-to-video, FP8 scaled high/low experts with shared text encoder and VAE.",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "repo_id": "Comfy-Org/Wan-2.2",
+          "filename": "split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+          "target": "diffusion_models"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan-2.2",
+          "filename": "split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+          "target": "diffusion_models"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+          "filename": "split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "target": "text_encoders"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+          "filename": "split_files/vae/wan_2.1_vae.safetensors",
+          "target": "vae"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan-2.2",
+          "filename": "split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+          "target": "loras"
+        },
+        {
+          "repo_id": "Comfy-Org/Wan-2.2",
+          "filename": "split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+          "target": "loras"
+        }
+      ]
+    }
+  }
+}
