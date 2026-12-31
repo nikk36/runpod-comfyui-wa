@@ -1,6 +1,6 @@
 # Model-specific RunPod ComfyUI worker.
 # Set RUNPOD_COMFYUI_TAG to a currently supported, tested worker-comfyui base tag.
-ARG RUNPOD_COMFYUI_TAG=5.11.0-base
+ARG RUNPOD_COMFYUI_TAG=5.1.0-base
 FROM runpod/worker-comfyui:${RUNPOD_COMFYUI_TAG}
 
 LABEL org.opencontainers.image.title="RunPod ComfyUI — WAN 2.2"
